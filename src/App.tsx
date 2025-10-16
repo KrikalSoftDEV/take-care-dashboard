@@ -6,7 +6,7 @@ function App() {
     <>
     <div>
       <h1>
-        🎉 Welcome Take Care Dashboard !! 🎉
+        🎉 Welcome Take Care Dashboard App !! 🎉
       </h1>
     </div>
     </>
